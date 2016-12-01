@@ -22,3 +22,7 @@ The only visible (i.e. import-able) parts of a package are its exports from the 
     import {ui} from 'girders-elements'; // ok
     import ui from 'girders-elements/ui'; // not ok
     import X from './elements/x'; // ok, within girders elements
+
+# Versioning Scheme
+
+We use [semantic versioning 2.0](https://github.com/netceteragroup/girders-elements/wiki/Developer-Guidelines). 
