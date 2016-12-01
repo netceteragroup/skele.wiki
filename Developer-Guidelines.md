@@ -23,6 +23,12 @@ The only visible (i.e. import-able) parts of a package are its exports from the 
     import ui from 'girders-elements/ui'; // not ok
     import X from './elements/x'; // ok, within girders elements
 
-# Versioning Scheme
+# Versioning and Branches
 
 We use [semantic versioning 2.0](https://github.com/netceteragroup/girders-elements/wiki/Developer-Guidelines). 
+
+We use [gitflow](http://nvie.com/posts/a-successful-git-branching-model/) as the development model, with the following notes:
+
+* The `master` is always production worthy, i.e. the `package.json` version is a valid version with no pre-release identifier in it.
+* The `develop` branch's version contains **the next version developed** with the **prerelease identifier** `-exp` appended. E.g. `0.1-exp`, `0.2-exp`.
+* The `package.json` version of the release branch contains the version being released with the **pre-relase identifier** `-beta` appended.
