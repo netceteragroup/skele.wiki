@@ -29,6 +29,6 @@ We use [semantic versioning 2.0](https://github.com/netceteragroup/girders-eleme
 
 We use [gitflow](http://nvie.com/posts/a-successful-git-branching-model/) as the development model, with the following notes:
 
-* The `master` is always production worthy, i.e. the `package.json` version is a valid version with no pre-release identifier in it.
-* The `develop` branch's version contains **the next version developed** with the **prerelease identifier** `-exp` appended. E.g. `0.1-exp`, `0.2-exp`.
+* The `master` is always production worthy, i.e. the `package.json` version is a valid version (`alpha` and `beta` versions are also allowed)
+* The `develop` branch's version contains **the next version developed** with the **prerelease identifier** `-SNAPSHOT` appended. E.g. `0.1-SNAPSHOT`, `0.2-SNAPSHOT`, `1.0.0-SNAPSHOT`.
 * The `package.json` version of the release branch contains the version being released with the **pre-relase identifier** `-beta` appended.
