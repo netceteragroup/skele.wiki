@@ -1,10 +1,10 @@
-# Language Flavor
+# Language Flavour
 
-ES2016 flavored for React development with export syntax extensions is used in NFF packages. In Babel terms, this is:
+ES2015 flavoured for React development with export syntax extensions is used in NFF packages. In Babel terms, this is:
 
     {
-      "presets": ["es2016", "react"],
-      "plugins": ["babel-plugin-syntax-export-extensions"]
+      "presets": ["es2015", "react"],
+      "plugins": ["syntax-export-extensions"]
     }
  
 # Imports and Exports
