@@ -38,7 +38,7 @@ We use [semantic versioning 2.0](http://semver.org).
 
 # Commit messages; reviewing and merging PRs and the Release log
 
-We use [conventional-gihub-releaser][] with the [angular convention][angular-convention] to 
+We use [conventional-github-releaser][] with the [angular convention][angular-convention] to 
 manage our releases on GitHub. This means that release notes are generated out of the content of
 our commit messages. We need to take some care of them in order to have valid release notes.
 
