@@ -16,6 +16,21 @@ $ npm adduser --registry=https://registry.npmjs.org --scope=@girders-elements
 $ yarn run release 
 ```
 
+## Publishing a new package for the first time
+
+We are using *scoped package* for all the packages and currently there is a problem when publishing a scoped package via `lerna` for the first time. Lerna does not explicitly call `npm publish --access public` for our packages, and, for scoped packages, this is required as they default to *private*.
+
+**If you added a new package  the default release process will not work**. 
+
+Follow these steps to publish a release that includes a previously unpublished package:
+
+```bash
+$ npm adduser --registry=https://registry.npmjs.org --scope=@girders-elements  # login
+$ yarn clean & yarn                                                            # deps
+$ ./node_modules/bin/lerna publish --skip-npm                                  # version but do not publish
+$ for i in packages/*; do (cd $i && npm publish --access public); done         # publish all packages manually with public access
+$ yarn run release:github                                                      # publish release notes 
+```
 ## If something goes wrong
 
 If publishing to NPM went through, not much you can do except to deprecate the package. If the `conventional-github-releaser` failed you can try to fix the problem and re-run just `yarn run release:github`. 
