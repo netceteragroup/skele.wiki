@@ -18,6 +18,16 @@ $ yarn run release
 
 ## Publishing a new package for the first time
 
+When adding a new package to the repo, make sure the `package.json` has the following configuration inside:
+
+
+```javascript
+  "publishConfig": {
+    "access": "public"
+  }
+```
+
+**The following is no longer relevant. **
 We are using *scoped package* for all the packages and currently there is a problem when publishing a scoped package via `lerna` for the first time. Lerna does not explicitly call `npm publish --access public` for our packages, and, for scoped packages, this is required as they default to *private*.
 
 **If you added a new package  the default release process will not work**. 
