@@ -3,16 +3,16 @@
 * Use [yarn](https://yarnpkg.com)
 * look at the `.node-version` to see which node to use or even better, use [nodenv](https://github.com/nodenv/nodenv)
 
-The project is [lerna][] monorepo. All the specifics are handled for you via the `postinstall`  
+The project is monorepo. It uses [Yarn Workspaces](https://yarnpkg.com/blog/2017/08/02/introducing-workspaces/) for bootstrapping the project and [lerna](https://lernajs.io/) for publishing.
 
 # Language Flavour
 
-ES2015 flavoured for React development with export syntax extensions is used in NFF packages. In Babel terms, this is:
-
+ES2015 flavored for React development with export syntax extensions is used in girders-elements packages. In Babel terms, this is:
+```javascript
     {
-      "presets": ["es2015", "react-native"]
+      "presets": ["react-native"]
     }
- 
+``` 
 # Imports and Exports
 
 ES6 Modules are used for module definitions.
