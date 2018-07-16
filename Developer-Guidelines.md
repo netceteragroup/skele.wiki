@@ -7,7 +7,7 @@ The project is monorepo. It uses [Yarn Workspaces](https://yarnpkg.com/blog/2017
 
 # Language Flavour
 
-ES2015 flavored for React development with export syntax extensions is used in girders-elements packages. In Babel terms, this is:
+ES2015 flavored for React development with export syntax extensions is used in Skele packages. In Babel terms, this is:
 ```javascript
     {
       "presets": ["react-native"]
@@ -25,9 +25,9 @@ ES6 Modules are used for module definitions.
 ## Public API of a package
 The only visible (i.e. import-able) parts of a package are its exports from the package's main module. It is not allowed to import a module from another package using a direct file reference. i.e.
 
-    import {ui} from '@girders-elements/core'; // ok
-    import ui from '@girders-elements/core/ui'; // not ok
-    import X from './elements/x'; // ok, within girders elements
+    import {ui} from '@skele/core'; // ok
+    import ui from '@skele/core/ui'; // not ok
+    import X from './elements/x'; // ok, within Skele
 
 # Versioning and Branches
 
