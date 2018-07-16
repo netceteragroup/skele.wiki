@@ -4,10 +4,10 @@
 
 2. Setup (once) a [github token](https://github.com/conventional-changelog/conventional-github-releaser#cli)
 
-3. Make sure you are logged into npm with privileges for publishing to the `@girders-elements` scope:
+3. Make sure you are logged into npm with privileges for publishing to the `@skele` scope:
 
 ```
-$ npm adduser --registry=https://registry.npmjs.org --scope=@girders-elements
+$ npm adduser --registry=https://registry.npmjs.org --scope=@skele
 ```
 
 3. run 
@@ -36,7 +36,7 @@ We are using *scoped package* for all the packages and currently there is a prob
 Follow these steps to publish a release that includes a previously unpublished package:
 
 ```bash
-$ npm adduser --registry=https://registry.npmjs.org --scope=@girders-elements  # login
+$ npm adduser --registry=https://registry.npmjs.org --scope=@skele             # login
 $ yarn clean & yarn                                                            # deps
 $ ./node_modules/bin/lerna publish --skip-npm                                  # version but do not publish
 $ for i in packages/*; do (cd $i && npm publish --access public); done         # publish all packages manually with public access
