@@ -23,9 +23,9 @@ When packaging for publishing the following happens:
   - `dist/index.production.js` (cjs module)
   - `dist/index.dev.js` (cjs module)
   
-- `index.mjs`:
+- `dist/index.mjs`:
 ```javascript
-export * from './dist/index.production.js'
+export * from './index.production.js'
 ```
 - `index.js`:
 ```javascript
